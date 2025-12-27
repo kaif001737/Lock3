@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fingerprint Authentication</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="/static/auth.js"></script>
+
+    <style>
+        body {
+            background: #020617;
+            color: white;
+            font-family: Arial;
+            text-align: center;
+            padding-top: 100px;
+        }
+        button {
+            padding: 14px 28px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            margin: 10px;
+            cursor: pointer;
+        }
+        .register {
+            background: #2563eb;
+            color: white;
+        }
+        .login {
+            background: #22c55e;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🔐 Fingerprint Authentication</h1>
+<p>Use your device's fingerprint sensor to continue</p>
+
+<button class="register" onclick="registerFingerprint()">Register Fingerprint</button>
+<br>
+<button class="login" onclick="startFingerprintAuth()">Login with Fingerprint</button>
+
+</body>
+</html>
